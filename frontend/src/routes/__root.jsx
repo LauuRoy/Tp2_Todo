@@ -1,0 +1,23 @@
+import * as React from 'react'
+import { Outlet, createRootRoute, Link } from '@tanstack/react-router'
+
+
+export const Route = createRootRoute({
+  component: RootComponent,
+})
+
+function RootComponent() {
+  return (
+    <React.Fragment>
+      <nav>
+        <ul>
+          <li><Link to="/">Accueil</Link></li>
+          <li><Link to="/stats">Statistiques</Link></li>
+        </ul>
+      </nav>
+
+      <div> <Outlet/> </div>
+      
+    </React.Fragment>
+  )
+}
